@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100d16">
+<meta name="description" content="A heartfelt apology for Isha">
+<title>The Court of My Heart ❤️</title>
+
+<style>
+:root {
+  --bg:#100d16;
+  --card:#211629;
+  --rose:#ee9bb7;
+  --gold:#d7b889;
+  --white:#f5eef2;
+  --muted:#b6aab7;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;background:var(--bg);color:var(--white);
+ font-family:Georgia,serif;line-height:1.7;
+ overflow-x:hidden;
+}
+button{font:inherit;cursor:pointer}
+.topbar{
+ position:fixed;top:0;left:0;width:100%;z-index:20;
+ display:flex;justify-content:space-between;align-items:center;
+ padding:14px 5%;background:#100d16df;
+}
+.wordmark{color:var(--gold);letter-spacing:3px;font-size:12px}
+.utility,.outline{
+ background:transparent;border:1px solid var(--rose);
+ color:var(--rose);padding:10px 18px;border-radius:30px;
+}
+.hero{
+ min-height:100vh;display:grid;place-items:center;
+ text-align:center;padding:100px 20px 60px;
+ background:radial-gradient(circle,#382039 0%,#100d16 65%);
+}
+.hero-content{max-width:800px}
+.eyebrow{color:var(--gold);letter-spacing:4px;font-size:12px}
+h1{font-size:clamp(48px,9vw,90px);line-height:1.05;margin:20px 0}
+.subtitle{font-style:italic;color:var(--rose);font-size:23px}
+.opening{font-size:19px;color:var(--muted);margin:25px auto}
+.heart{font-size:75px;color:var(--rose);animation:beat 1.8s infinite}
+@keyframes beat{50%{transform:scale(1.18)}}
+.primary{
+ background:linear-gradient(120deg,#f1b3c5,#d98da9);
+ border:0;color:#21101a;padding:15px 32px;border-radius:40px;
+ letter-spacing:2px;font-weight:bold;margin-top:25px;
+ transition:.3s;
+}
+.primary:hover{transform:translateY(-4px);box-shadow:0 0 30px #ee9bb755}
+main{
+ display:block;
+ opacity:1;
+ visibility:visible;
+ pointer-events:auto;
+}
+.chapter{
+ max-width:1050px;margin:auto;padding:100px 22px;
+ text-align:center;
+}
+.chapter-number{color:var(--rose);letter-spacing:3px;font-size:12px}
+h2{font-size:clamp(32px,6vw,55px);font-weight:normal;margin:15px 0}
+.intro{color:var(--muted);max-width:650px;margin:15px auto 40px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.card{
+ background:linear-gradient(145deg,#302039,#17121e);
+ border:1px solid #ffffff20;padding:30px 20px;
+ min-height:150px;
+}
+.card small{color:var(--gold);letter-spacing:2px}
+.card h3{font-size:25px;font-weight:normal}
+.prose{max-width:700px;margin:35px auto;color:var(--muted);font-size:19px}
+.stamp{color:var(--rose);border:1px solid var(--rose);padding:12px;display:inline-block;transform:rotate(-3deg)}
+.regrets,.promises{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.reveal,.promise{
+ background:#211629;border:1px solid #ffffff25;color:var(--white);
+ padding:20px 12px;min-height:175px;transition:.3s;
+}
+.reveal:hover,.promise:hover{border-color:var(--rose);transform:translateY(-5px)}
+.reveal .copy{filter:blur(4px);opacity:.4;transition:.4s}
+.reveal.open .copy{filter:none;opacity:1}
+.hint{display:block;color:var(--rose);font-size:12px;margin-top:15px}
+.timeline{max-width:650px;margin:40px auto;text-align:left;border-left:1px solid var(--rose);padding-left:25px}
+.moment{padding:10px 0 30px;color:var(--muted)}
+.moment strong{display:block;color:var(--white);font-size:20px;font-weight:normal}
+.letter{
+ max-width:750px;margin:auto;padding:40px;
+ text-align:left;background:#241a29;
+ border:1px solid #d7b88955;
+}
+.letter p{white-space:pre-line;color:#e0d1dc;font-size:18px;line-height:2}
+.signoff{color:var(--rose);font-style:italic}
+.promise{min-height:150px}
+.promise.active{border-color:var(--gold);color:var(--gold)}
+.quote{font-size:24px;color:var(--gold);font-style:italic;max-width:750px;margin:40px auto}
+.memories{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.memory{
+ background:#211629;padding:12px;border:1px solid #ffffff20;
+}
+.memory-art{
+ height:190px;display:grid;place-items:center;
+ background:radial-gradient(circle,#68405e,#211629);
+ color:var(--rose);font-size:45px;
+}
+.memory h3{font-weight:normal}
+.verdict{font-size:23px;color:var(--muted);line-height:2}
+.final{max-width:800px}
+.responses{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.response-message{color:var(--rose);font-size:20px;min-height:60px;margin-top:30px}
+footer{text-align:center;padding:30px;border-top:1px solid #ffffff20;color:var(--muted)}
+#particles{position:fixed;inset:0;pointer-events:none;z-index:-1}
+@media(max-width:700px){
+ .grid,.memories{grid-template-columns:1fr}
+ .regrets,.promises{grid-template-columns:repeat(2,1fr)}
+ .letter{padding:22px}
+ .topbar{padding:12px}
+ .wordmark{font-size:9px;letter-spacing:1px}
+}
+@media(max-width:400px){
+ .regrets,.promises{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="particles"></canvas>
+
+<header class="topbar">
+ <div class="wordmark">THE COURT OF MY HEART</div>
+ <div>
+  <button class="utility" id="music">♫ Music off</button>
+  <button class="utility" id="restart">↺ Restart</button>
+ </div>
+</header>
+
+<section class="hero" id="opening">
+ <div class="hero-content">
+  <p class="eyebrow">A QUIET CONFESSION · FOR ISHA</p>
+  <div class="heart">♥</div>
+  <p class="opening">Some mistakes don't just create distance.<br>They make you realise how precious someone really is.</p>
+  <h1>The Court<br>of My Heart</h1>
+  <div class="subtitle">A Case Against Myself</div>
+  <p class="opening">Today, I am not here to defend myself. I am here to accept that I hurt someone who deserved better.</p>
+  <button class="primary" id="enterButton">ENTER MY HEART ♥</button>
+ </div>
+</section>
+
+<main id="story">
+
+<section class="chapter" id="courtroom">
+ <div class="chapter-number">01 — THE HEARING</div>
+ <h2>The Case Against Myself</h2>
+ <p class="intro">No arguments. No excuses. Just the truth as I understand it.</p>
+ <div class="grid">
+  <div class="card"><small>THE ACCUSED</small><h3>Me</h3>Accountable for my choices.</div>
+  <div class="card"><small>THE PERSON I HURT</small><h3>Isha</h3>Someone who deserved tenderness.</div>
+  <div class="card"><small>THE CHARGE</small><h3>Taking feelings for granted</h3>Not showing enough care.</div>
+ </div>
+ <p class="prose">I could give you hundreds of explanations, but none of them can erase how you felt. I don't want to make excuses. I want to take responsibility for my actions.</p>
+ <div class="stamp">GUILTY OF HURTING THE PERSON I LOVE</div>
+</section>
+
+<section class="chapter">
+ <div class="chapter-number">02 — WHAT I CARRY</div>
+ <h2>The Things I Regret</h2>
+ <p class="intro">Tap each card to reveal what I wish I had understood sooner.</p>
+ <div class="regrets">
+  <button class="reveal"><span class="copy">I regret the moments I made you feel unheard.</span><span class="hint">Tap to uncover</span></button>
+  <button class="reveal"><span class="copy">I regret the times I didn't understand your emotions.</span><span class="hint">Tap to uncover</span></button>
+  <button class="reveal"><span class="copy">I regret making you question my love.</span><span class="hint">Tap to uncover</span></button>
+  <button class="reveal"><span class="copy">I regret allowing my mistakes to create distance between us.</span><span class="hint">Tap to uncover</span></button>
+  <button class="reveal"><span class="copy">I regret not always giving you the care you deserve.</span><span class="hint">Tap to uncover</span></button>
+ </div>
+</section>
+
+<section class="chapter">
+ <div class="chapter-number">03 — IF TIME WOULD LISTEN</div>
+ <h2>If Only I Could Go Back...</h2>
+ <p class="intro">A small rewind through the moments I wish I had met with more care.</p>
+ <button class="outline" id="rewind">⟲ REWIND THE MOMENT</button>
+ <div class="timeline" id="timeline">
+  <div class="moment"><strong>The moment I should have paused</strong>Before reacting, I could have taken a breath and listened.</div>
+  <div class="moment"><strong>The moment I should have asked</strong>Instead of assuming, I could have asked what you needed.</div>
+  <div class="moment"><strong>The moment I should have shown you</strong>Care is not just what I feel; it is what I make you feel.</div>
+ </div>
+ <p class="prose" id="rewindText">If I could return to those moments, I would listen more carefully, understand you better, and choose my words with more love.</p>
+</section>
+
+<section class="chapter" id="letter">
+ <div class="chapter-number">04 — FROM THE HEART</div>
+ <h2>A Letter for Isha</h2>
+ <p class="intro">Written slowly. Meant without conditions.</p>
+ <article class="letter">
+  <h3 style="color:var(--gold)">Dear Isha,</h3>
+  <p id="letterText"></p>
+  <div class="signoff" id="signoff" hidden>With all my heart,<br>Your person. ❤️</div>
+ </article>
+</section>
+
+<section class="chapter">
+ <div class="chapter-number">05 — WHAT I WILL PRACTISE</div>
+ <h2>My Promises</h2>
+ <p class="intro">Not grand declarations. Small choices, repeated and made real.</p>
+ <div class="promises">
+  <button class="promise">I promise to listen before reacting.</button>
+  <button class="promise">I promise to understand your feelings.</button>
+  <button class="promise">I promise to communicate honestly.</button>
+  <button class="promise">I promise to work on my mistakes.</button>
+  <button class="promise">I promise to show love through actions.</button>
+ </div>
+ <p class="quote">"I cannot promise that I will never make mistakes again, but I can promise that I will never stop learning from them."</p>
+</section>
+
+<section class="chapter">
+ <div class="chapter-number">06 — A LITTLE GARDEN</div>
+ <h2>Our Beautiful Memories</h2>
+ <p class="intro">A few frames waiting for the moments that belong to us.</p>
+ <div class="memories">
+  <div class="memory"><div class="memory-art">✧</div><h3>The Little Things</h3><p>Ordinary moments that felt like ours.</p></div>
+  <div class="memory"><div class="memory-art">☾</div><h3>Somewhere Together</h3><p>A place made brighter by you.</p></div>
+  <div class="memory"><div class="memory-art">❋</div><h3>A Day to Keep</h3><p>One of the reasons I feel grateful.</p></div>
+ </div>
+</section>
+
+<section class="chapter" id="verdict">
+ <div class="chapter-number">07 — THE FINAL VERDICT</div>
+ <h2>The Court Has Reached Its Verdict.</h2>
+ <p class="verdict">
+ I cannot change yesterday.<br>
+ I cannot undo the moments that hurt you.<br>
+ But I can take responsibility for tomorrow.
+ </p>
+ <div class="heart">♥</div>
+ <p style="color:var(--gold);letter-spacing:2px">MY ONLY DEFENCE IS MY PROMISE TO BECOME BETTER.</p>
+</section>
+
+<section class="chapter final">
+ <div class="chapter-number">08 — WHENEVER YOU'RE READY</div>
+ <h2>Isha, I know forgiveness cannot be demanded.</h2>
+ <p class="intro">Take your time. Feel whatever you need to feel. I will respect your feelings.</p>
+ <div class="responses">
+  <button class="outline response" data-message="Take all the time you need. I respect that.">I NEED SOME TIME</button>
+  <button class="outline response" data-message="I'll listen, without interrupting or defending myself.">I WANT TO TALK</button>
+  <button class="primary response" data-message="Thank you for giving us a chance. I'll work to make my actions match my words.">I ACCEPT YOUR APOLOGY</button>
+ </div>
+ <p class="response-message" id="responseMessage"></p>
+</section>
+
+</main>
+
+<footer>Made with honesty, for Isha ♥</footer>
+
+<script>
+(() => {
+ "use strict";
+
+ const enterButton = document.getElementById("enterButton");
+ const story = document.getElementById("story");
+
+ // FIX: Reliable Enter My Heart button
+ enterButton.addEventListener("click", () => {
+   story.style.display = "block";
+   document.body.classList.add("entered");
+
+   document.getElementById("courtroom").scrollIntoView({
+     behavior: "smooth",
+     block: "start"
+   });
+ });
+
+ // Regret cards
+ document.querySelectorAll(".reveal").forEach(card => {
+   card.addEventListener("click", () => {
+     card.classList.toggle("open");
+     card.querySelector(".hint").textContent =
+       card.classList.contains("open") ? "Revealed ♥" : "Tap to uncover";
+   });
+ });
+
+ // Promise cards
+ document.querySelectorAll(".promise").forEach(card => {
+   card.addEventListener("click", () => {
+     card.classList.toggle("active");
+     if (card.classList.contains("active")) {
+       card.textContent = "✓ " + card.textContent.replace(/^✓ /, "");
+     } else {
+       card.textContent = card.textContent.replace(/^✓ /, "");
+     }
+   });
+ });
+
+ // Rewind animation
+ document.getElementById("rewind").addEventListener("click", () => {
+   const timeline = document.getElementById("timeline");
+   timeline.animate([
+     {opacity:1,transform:"translateX(0)"},
+     {opacity:.2,transform:"translateX(30px)"},
+     {opacity:1,transform:"translateX(0)"}
+   ], {duration:1000});
+
+   const message = document.getElementById("rewindText");
+   message.animate([
+     {opacity:0,transform:"translateY(10px)"},
+     {opacity:1,transform:"translateY(0)"}
+   ], {duration:1000});
+ });
+
+ // Apology letter typing animation
+ const letter = `I don't know whether these words can express everything I feel, but I genuinely want you to know something.
+
+I am sorry.
+
+Not just because things are difficult right now, but because I understand that my actions may have hurt someone who means so much to me.
+
+You never deserved to feel ignored, unimportant, or misunderstood.
+
+I know saying sorry is easy. Changing my behaviour is the difficult part, and that's exactly what I want to work on.
+
+I don't expect everything to become normal just because I created this website. I don't expect you to forget what happened.
+
+I just want an opportunity to show you through my actions that I can become more understanding, patient, responsible, and caring.
+
+You are important to me, Isha.
+
+And I'm genuinely sorry.`;
+
+ let typed = false;
+ function typeLetter() {
+   if (typed) return;
+   typed = true;
+
+   const output = document.getElementById("letterText");
+   const signoff = document.getElementById("signoff");
+   let i = 0;
+
+   function type() {
+     output.textContent = letter.substring(0, i);
+     i++;
+     if (i <= letter.length) {
+       setTimeout(type, letter[i-2] === "\n" ? 250 : 22);
+     } else {
+       signoff.hidden = false;
+     }
+   }
+   type();
+ }
+
+ if ("IntersectionObserver" in window) {
+   const observer = new IntersectionObserver(entries => {
+     entries.forEach(entry => {
+       if (entry.isIntersecting) {
+         typeLetter();
+         observer.disconnect();
+       }
+     });
+   }, {threshold:0.1});
+   observer.observe(document.getElementById("letter"));
+ } else {
+   typeLetter();
+ }
+
+ // Final response buttons
+ document.querySelectorAll(".response").forEach(button => {
+   button.addEventListener("click", () => {
+     document.getElementById("responseMessage").textContent =
+       button.dataset.message;
+   });
+ });
+
+ // Music: soft generated ambient chord
+ let audioContext = null;
+ let oscillators = [];
+ let musicOn = false;
+
+ document.getElementById("music").addEventListener("click", async function() {
+   if (musicOn) {
+     oscillators.forEach(o => {
+       try { o.stop(); } catch(e) {}
+     });
+     oscillators = [];
+     if (audioContext) await audioContext.close();
+     audioContext = null;
+     musicOn = false;
+     this.textContent = "♫ Music off";
+     return;
+   }
+
+   const Audio = window.AudioContext || window.webkitAudioContext;
+   if (!Audio) {
+     this.textContent = "Audio unavailable";
+     return;
+   }
+
+   audioContext = new Audio();
+   if (audioContext.state === "suspended") await audioContext.resume();
+
+   [196,246.94,293.66].forEach((frequency,index) => {
+     const oscillator = audioContext.createOscillator();
+     const gain = audioContext.createGain();
+     oscillator.type = "sine";
+     oscillator.frequency.value = frequency;
+     gain.gain.value = index === 0 ? 0.035 : 0.018;
+     oscillator.connect(gain);
+     gain.connect(audioContext.destination);
+     oscillator.start();
+     oscillators.push(oscillator);
+   });
+
+   musicOn = true;
+   this.textContent = "♫ Music on";
+ });
+
+ // Restart experience
+ document.getElementById("restart").addEventListener("click", async () => {
+   if (musicOn) document.getElementById("music").click();
+
+   document.querySelectorAll(".reveal").forEach(card => {
+     card.classList.remove("open");
+     card.querySelector(".hint").textContent = "Tap to uncover";
+   });
+
+   document.querySelectorAll(".promise").forEach(card => {
+     card.classList.remove("active");
+     card.textContent = card.textContent.replace(/^✓ /, "");
+   });
+
+   document.getElementById("responseMessage").textContent = "";
+   document.getElementById("letterText").textContent = "";
+   document.getElementById("signoff").hidden = true;
+
+   typed = false;
+   window.scrollTo({top:0,behavior:"smooth"});
+ });
+
+ // Floating ambient particles
+ const canvas = document.getElementById("particles");
+ const ctx = canvas.getContext("2d");
+ let particles = [];
+
+ function resize() {
+   const ratio = Math.min(window.devicePixelRatio || 1, 2);
+   canvas.width = window.innerWidth * ratio;
+   canvas.height = window.innerHeight * ratio;
+   canvas.style.width = window.innerWidth + "px";
+   canvas.style.height = window.innerHeight + "px";
+   ctx.setTransform(ratio,0,0,ratio,0,0);
+
+   particles = Array.from({length:45}, () => ({
+     x:Math.random()*window.innerWidth,
+     y:Math.random()*window.innerHeight,
+     r:Math.random()*1.5+.3,
+     speed:Math.random()*.3+.05
+   }));
+ }
+
+ function animate() {
+   ctx.clearRect(0,0,window.innerWidth,window.innerHeight);
+   particles.forEach(p => {
+     ctx.fillStyle="rgba(238,155,183,.5)";
+     ctx.beginPath();
+     ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+     ctx.fill();
+     if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+       p.y -= p.speed;
+       if (p.y < 0) {
+         p.y=window.innerHeight;
+         p.x=Math.random()*window.innerWidth;
+       }
+     }
+   });
+   if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+     requestAnimationFrame(animate);
+   }
+ }
+
+ window.addEventListener("resize",resize);
+ resize();
+ animate();
+
+})();
+</script>
+</body>
+    </html>
